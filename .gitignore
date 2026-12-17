@@ -1,0 +1,15 @@
+# Generated build files
+lex.yy.c
+small-c
+small-c.tab.c
+small-c.tab.h
+
+# Local backups
+makefile-original
+small-c-main-original.c
+small-c-original.y
+
+# Unrelated or unused files
+roots.c
+tokens.h
+feature-test.c
